@@ -1,0 +1,362 @@
+/*
+ * Final QA layer.
+ * This file is intentionally loaded after the Figma geometry stylesheet, so
+ * interaction fixes are not overwritten by the desktop artboard rules.
+ */
+
+main > section {
+  content-visibility: visible !important;
+  contain: none !important;
+  overflow: visible !important;
+}
+
+.nav { z-index: 100; }
+.nav__item { z-index: 101; }
+.nav__dropdown { z-index: 120; }
+.nav__items .nav__link,
+.nav__items .nav__link[data-roll-fill-initialized='true'],
+.nav__items a.nav__link--cta[data-roll-fill-initialized='true'] {
+  background: #fff !important;
+  color: rgba(37, 35, 33, 0.82) !important;
+  box-shadow: 0 4px 18px rgba(37, 35, 33, 0.08);
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+.nav__items .nav__link:hover,
+.nav__item:hover > .nav__link,
+.nav__item:focus-within > .nav__link,
+.nav--dark .nav__item:hover > .nav__link,
+.nav--dark .nav__item:focus-within > .nav__link,
+.nav--light .nav__item:hover > .nav__link,
+.nav--light .nav__item:focus-within > .nav__link {
+  background: #fff !important;
+  color: var(--ink) !important;
+  box-shadow: 0 8px 24px rgba(37, 35, 33, 0.12);
+}
+.nav__dropdown a:hover,
+.nav__dropdown a:focus-visible {
+  background: var(--orange) !important;
+  color: #fff;
+  outline: 0;
+}
+
+.stage,
+.rooms,
+.catalog,
+.projects,
+.documents,
+.news,
+.testimonials,
+.expert,
+.faq {
+  overflow: visible !important;
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+.faq {
+  padding-bottom: 120px !important;
+}
+
+.process.is-horizontal-scroll-active .process__track {
+  overflow: hidden;
+  cursor: default;
+}
+
+.process.is-horizontal-scroll-active .process__rail {
+  will-change: transform;
+}
+
+.stage__grid,
+.rooms__grid,
+.catalog__grid,
+.projects__track,
+.wellness__track,
+.documents__grid,
+.news__grid,
+.testimonials__grid {
+  padding-bottom: 0 !important;
+}
+
+@media (min-width: 1501px) {
+  .documents:not(.production):not(.news):not(.request):not(.faq),
+  main > section.section:not(.production):not(.news):not(.request):not(.faq) {
+    padding-bottom: 0 !important;
+  }
+}
+
+.room-card,
+.product-card,
+.project-card,
+.news-card,
+.wellness-card,
+.documents__grid article,
+.testimonials__grid article {
+  overflow: hidden;
+}
+
+.room-card,
+.process-card,
+.project-card,
+.product-card,
+.news-card,
+.wellness-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.process-card { min-height: 462px !important; height: auto !important; }
+.product-card { min-height: 467px !important; height: auto !important; }
+.room-card { min-height: 596px !important; }
+.project-card { min-height: 548px !important; }
+.news-card { min-height: 474px !important; }
+.wellness-card { min-height: 467px !important; height: auto !important; }
+.documents__grid article { height: 288px !important; min-height: 288px !important; }
+.testimonials__grid article { height: 550px !important; min-height: 550px !important; display: flex; flex-direction: column; }
+.testimonials__grid .asset {
+  flex: 1 1 auto !important;
+  height: auto !important;
+  min-height: 0 !important;
+  width: 100%;
+  background-color: var(--soft) !important;
+  background-size: cover !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+}
+
+.news-card h3,
+.news-card p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.news-card h3 {
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+.news-card p {
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
+.directions__content > a {
+  border-radius: 0;
+}
+.directions__content > a:hover,
+.directions__content > a:focus-visible {
+  background: var(--orange) !important;
+  border-color: transparent !important;
+  color: #fff;
+}
+.directions__content > a:hover strong,
+.directions__content > a:hover span,
+.directions__content > a:focus-visible strong,
+.directions__content > a:focus-visible span {
+  color: #fff !important;
+}
+
+@media (min-width:1501px) {
+  .directions__content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    box-sizing: border-box;
+    padding-top: 96px;
+  }
+
+  .directions__content > p {
+    position: static;
+    margin: 0 0 30px;
+  }
+
+  .directions__content > a {
+    position: static;
+    top: auto;
+    left: auto;
+    width: 100%;
+    height: auto;
+    min-height: 104px;
+    margin: 0;
+    box-sizing: border-box;
+  }
+
+  .directions__content > a:hover,
+  .directions__content > a:focus-visible {
+    height: auto;
+  }
+}
+
+.documents__grid article {
+  transition: background .24s ease, transform .24s ease;
+}
+.documents__grid article:hover,
+.documents__grid article:focus-within {
+  background: var(--orange);
+  transform: translateY(-4px);
+}
+.documents__grid article:hover h3,
+.documents__grid article:focus-within h3 {
+  color: #fff;
+}
+.documents__grid article:hover .asset,
+.documents__grid article:focus-within .asset {
+  filter: saturate(1.08) contrast(1.03);
+}
+
+.slider-ui {
+  position: relative;
+  z-index: 5;
+}
+.slider-ui button:hover,
+.slider-ui button:focus-visible {
+  background: var(--orange);
+  box-shadow: 0 12px 30px rgba(255,100,48,.26);
+  outline: 0;
+}
+.slider-ui button:hover::before,
+.slider-ui button:focus-visible::before {
+  filter: brightness(0) invert(1);
+}
+
+.image-cta__copy > .button,
+.team__copy > .button,
+.team__copy > .actions,
+.production__content > .button,
+.hero__copy > .actions {
+  margin-top: 40px !important;
+}
+
+.production-service .team__copy > .button {
+  margin-top: 40px !important;
+}
+
+/* Full-bleed team blocks: 120px from bottom, copy + quote aligned on button baseline. */
+@media (min-width: 768px) {
+  .image-cta.team {
+    height: 1080px;
+    min-height: 1080px;
+  }
+
+  .image-cta.team .team__inner {
+    position: relative;
+    display: block;
+    height: 100%;
+    min-height: 100%;
+    padding: 0 !important;
+    box-sizing: border-box;
+  }
+
+  .image-cta.team .team__stats {
+    position: absolute;
+    top: 80px;
+    left: 0;
+    right: auto;
+    width: fit-content;
+    max-width: 100%;
+    z-index: 1;
+    margin: 0;
+  }
+
+  .image-cta.team .team__stats div {
+    flex: none;
+  }
+
+  .image-cta.team .team__footer {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 120px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 48px;
+    width: 100%;
+    margin-top: 0;
+  }
+
+  .image-cta.team .team__copy {
+    position: static;
+    width: 872px;
+    max-width: calc(100% - 535px);
+    margin: 0;
+    flex: 0 1 872px;
+  }
+
+  .image-cta.team .team__quote,
+  .image-cta.team .team__help {
+    position: static;
+    width: 487px;
+    max-width: 38%;
+    margin: 0;
+    flex: 0 0 487px;
+    display: block;
+  }
+}
+
+.expert__content {
+  overflow: visible !important;
+}
+
+.accordion {
+  overflow: visible !important;
+}
+.accordion article {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  overflow: hidden !important;
+  min-height: 92px;
+  box-sizing: border-box;
+}
+.accordion button i {
+  flex: 0 0 44px !important;
+  width: 44px !important;
+  height: 44px !important;
+  min-width: 44px !important;
+  min-height: 44px !important;
+  max-width: 44px !important;
+  max-height: 44px !important;
+  aspect-ratio: 1 / 1 !important;
+  align-self: center !important;
+  display: block !important;
+  box-sizing: border-box !important;
+  background-size: 24px 24px !important;
+  transform-origin: center center !important;
+}
+.accordion__answer {
+  display: grid !important;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  overflow: hidden !important;
+  transition: grid-template-rows .45s cubic-bezier(.22, 1, .36, 1), opacity .35s ease !important;
+}
+.accordion__answer-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+.accordion__answer-inner p {
+  margin: 0;
+  padding: 18px 70px 6px 0;
+  color: var(--muted);
+}
+.accordion__answer-inner p + p {
+  padding-top: 12px;
+}
+.accordion article.open .accordion__answer {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+@media (max-width: 767px) {
+  .room-card,
+  .process-card,
+  .product-card,
+  .project-card,
+  .news-card,
+  .documents__grid article,
+  .testimonials__grid article {
+    min-height: auto !important;
+    height: auto !important;
+  }
+}

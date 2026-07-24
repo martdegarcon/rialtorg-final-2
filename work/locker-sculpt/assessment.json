@@ -1,0 +1,37 @@
+{
+  "name": "RT-D-007 Locker",
+  "source": "https://www.rialtorg.ru/catalogue/tovary/rt-d-007.html",
+  "objectClass": { "primaryDomain": "object", "complexity": "moderate" },
+  "qualityContract": {
+    "goal": "Faithful hard-surface rebuild of double-sided 12-section school changing locker with interactive doors and product-photo environment",
+    "mustMatch": [
+      "light birch LDSP vertical grain (~#c4baa6)",
+      "3 columns × 2 tiers × 2 faces = 12 sections",
+      "flush overlay doors with ~2 mm reveals",
+      "matte-black rectangular vertical handles + e-lock plates clustered to midline",
+      "square-tube powder-coated metal plinth 25×25 with black adjustable feet",
+      "clothes rail + J-hook + shelf per cell",
+      "grey floor tiles + cream wall + mustard wavy mural + frosted glass door"
+    ]
+  },
+  "detailInventory": [
+    { "id": "wood-grain", "kind": "linework", "mapsTo": "procedural birch albedo + roughness maps" },
+    { "id": "pvc-edge", "kind": "bevel", "mapsTo": "door edge banding strips" },
+    { "id": "door-reveal", "kind": "seam", "mapsTo": "face frame + soft reveal overlay" },
+    { "id": "e-lock", "kind": "fastener", "mapsTo": "lock plate + keypad + status LED" },
+    { "id": "handle-bar", "kind": "raised ridge", "mapsTo": "rectangular pull on standoffs" },
+    { "id": "hw-midline", "kind": "layout", "mapsTo": "top-tier low / bottom-tier high hardware" },
+    { "id": "frame-25", "kind": "structural", "mapsTo": "25×25 tube plinth with high+low rails" },
+    { "id": "foot-cap", "kind": "fastener", "mapsTo": "black plastic foot pads" },
+    { "id": "rail-hook", "kind": "interior", "mapsTo": "chrome rail + brackets + J-hook + shelf" },
+    { "id": "tile-grout", "kind": "environment", "mapsTo": "large grey tile texture" },
+    { "id": "mural-wave", "kind": "environment", "mapsTo": "mustard wave graphic on cream wall" },
+    { "id": "frost-door", "kind": "environment", "mapsTo": "frosted glass door + chrome pull" },
+    { "id": "window-city", "kind": "environment", "mapsTo": "green wall window with blind + city view" }
+  ],
+  "layout": {
+    "sections": 12,
+    "formula": "3 columns × 2 tiers × 2 faces",
+    "article": "RT-D-007"
+  }
+}

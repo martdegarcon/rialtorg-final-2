@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="РиалТорг — комплексное оснащение образовательных и социальных объектов">
+  <title>РиалТорг — оснащение образовательных объектов</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="assets.css">
+  <link rel="stylesheet" href="figma-desktop.css">
+  <link rel="stylesheet" href="overrides.css">
+  <link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+  <header class="hero" id="top">
+    <div class="hero__media media-placeholder media-placeholder--dark"></div>
+    <nav class="nav" aria-label="Основная навигация">
+      <div class="nav__compact">
+        <a class="brand" href="#top"><img class="brand__logo" src="assets/images/rialtorg-logo.png" alt="" decoding="async"><span class="brand__text">РиалТорг</span></a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Открыть меню"><span></span><span></span></button>
+      </div>
+      <div class="nav__items">
+        <div class="nav__item">
+          <a class="nav__link" href="#solutions"><span class="nav__label">Решения</span><i class="chevron-down"></i></a>
+          <div class="nav__dropdown" aria-label="Подменю Решения">
+            <a href="#turnkey">Комплектация под&nbsp;ключ</a>
+            <a href="#rooms">Готовые помещения</a>
+            <a href="#catalog">Каталог товаров</a>
+            <a href="#wellness">Оздоровительные учреждения</a>
+            <a href="#production">Производство и&nbsp;сервис</a>
+          </div>
+        </div>
+        <div class="nav__item">
+          <a class="nav__link" href="#expert"><span class="nav__label nav__label--long">141 и&nbsp;838-ФЗ</span><span class="nav__label nav__label--short">838-ФЗ</span><i class="chevron-down"></i></a>
+          <div class="nav__dropdown" aria-label="Подменю 141 и 838-ФЗ">
+            <a href="#process">Этапы работы</a>
+            <a href="#compliance">Нормативы и&nbsp;консультация</a>
+            <a href="#advantages">Преимущества</a>
+            <a href="#documents">Документы</a>
+            <a href="#faq">Частые вопросы</a>
+            <a href="#calculator">Калькулятор</a>
+          </div>
+        </div>
+        <div class="nav__item">
+          <a class="nav__link" href="#catalog"><span class="nav__label">Каталог</span><i class="chevron-down"></i></a>
+          <div class="nav__dropdown" aria-label="Подменю Каталог">
+            <a href="#catalog">Популярные позиции</a>
+            <a href="#directions">Направления</a>
+            <a href="#projects">Объекты</a>
+          </div>
+        </div>
+        <div class="nav__item">
+          <a class="nav__link" href="#about"><span class="nav__label nav__label--long">О&nbsp;компании</span><span class="nav__label nav__label--short">О&nbsp;нас</span><i class="chevron-down"></i></a>
+          <div class="nav__dropdown" aria-label="Подменю О компании">
+            <a href="#about">Команда</a>
+            <a href="#news">Новости</a>
+            <a href="#testimonials">Отзывы</a>
+          </div>
+        </div>
+        <a
+          class="nav__link nav__link--cta roll-fill-button"
+          data-roll-fill-button
+          href="#lead-modal" data-lead-open
+        >
+          <span data-roll-fill-label><span class="nav__label nav__label--long">Заказать звонок</span><span class="nav__label nav__label--short">Звонок</span></span>
+          <i class="arrow" data-roll-fill-icon aria-hidden="true"></i>
+        </a>
+      </div>
+    </nav>
+    <div class="hero__content shell">
+      <div class="hero__main">
+        <div class="hero__copy">
+          <h1>Оснащаем школы, детские сады и&nbsp;кампусы — от&nbsp;проверки ТХ до&nbsp;монтажа и&nbsp;документов</h1>
+          <p>Пришлите ТХ, проект или ведомость помещений — проверим исходные данные и&nbsp;вернём предварительный расчёт за&nbsp;2 рабочих дня. Работаем с&nbsp;новыми объектами, капремонтом и&nbsp;госзакупками.</p>
+          <div class="actions">
+            <a class="button button--orange" href="#calculator" data-roll-fill-button>
+              <span data-roll-fill-label>Рассчитать оснащение</span>
+              <i class="arrow" data-roll-fill-icon aria-hidden="true"></i>
+            </a>
+            <a class="button button--glass" href="#projects" data-roll-fill-button>
+              <span data-roll-fill-label>Показать кейсы</span>
+            </a>
+          </div>
+        </div>
+        <form class="hero__form glass-card" id="hero-lead" action="#" method="post">
+          <h2 class="hero__form-title">Получите предварительный расчёт</h2>
+          <label class="hero__form-field">
+            <span>Имя</span>
+            <input type="text" name="name" placeholder="Имя" autocomplete="name" required>
+          </label>
+          <label class="hero__form-field">
+            <span>Телефон</span>
+            <input type="tel" name="phone" placeholder="Телефон" autocomplete="tel" required>
+          </label>
+          <label class="hero__form-file">
+            <input type="file" name="attachment" accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png,.zip" data-hero-file>
+            <span class="hero__form-file-icon" aria-hidden="true"></span>
+            <span class="hero__form-file-label" data-hero-file-label>Прикрепить ТХ или ведомость</span>
+          </label>
+          <button class="button button--orange" type="submit" data-roll-fill-button>
+            <span data-roll-fill-label>Отправить на&nbsp;расчёт</span>
+            <i class="arrow" data-roll-fill-icon aria-hidden="true"></i>
+          </button>
+          <p class="hero__form-note">Ответим в&nbsp;течение 2 рабочих дней</p>
+        </form>
+      </div>
+      <div class="hero__facts hero__facts--bar glass-card" data-hero-facts-rotator>
+        <div class="hero__facts-viewport" data-hero-facts-viewport>
+          <div class="hero__facts-set hero__facts-set--row" data-hero-facts-set>
+            <p><strong>С&nbsp;2008 года</strong><span>Оснащаем образовательные и&nbsp;социальные объекты</span></p>
+            <p><strong>500+ учреждений</strong><span>Укомплектованы мебелью и&nbsp;оборудованием</span></p>
+            <p><strong>1500 м²</strong><span>Собственных производственных площадей</span></p>
+          </div>
+          <div class="hero__facts-set hero__facts-set--row" data-hero-facts-set>
+            <p><strong>18 лет</strong><span>В&nbsp;оснащении объектов</span></p>
+            <p><strong>Полный цикл</strong><span>У&nbsp;одного подрядчика</span></p>
+            <p><strong>500+</strong><span>Объектов оснащено</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section stage" id="solutions">
+      <div class="shell">
+        <div class="section-head section-head--split">
+          <div class="section-intro">
+            <h2>Можно прийти с&nbsp;целым объектом, отдельным помещением или готовым ТХ</h2>
+            <p>Необязательно самостоятельно подбирать сотни позиций и&nbsp;координировать нескольких поставщиков. Возьмём на&nbsp;себя необходимый объём работ — от&nbsp;поставки отдельных товаров до&nbsp;комплексного оснащения объекта.</p>
+          </div>
+        </div>
+        <div class="stage__grid">
+          <a class="feature-tile tone-sand" href="#" target="_blank" rel="noopener noreferrer" aria-label="Комплексное оснащение объекта"><span class="feature-tile__hover" aria-hidden="true"><i class="arrow"></i></span><h3>Комплексное оснащение объекта</h3><p>Проверяем исходные данные, подбираем решения, комплектуем, поставляем, собираем и&nbsp;монтируем оборудование.</p></a>
+          <a class="feature-tile tone-mint" href="#" target="_blank" rel="noopener noreferrer" aria-label="Отдельные помещения"><span class="feature-tile__hover" aria-hidden="true"><i class="arrow"></i></span><h3>Отдельные помещения</h3><p>Оснащаем учебные кабинеты, спальни, игровые, библиотеки, пищеблоки, рекреации и&nbsp;специализированные зоны.</p></a>
+          <a class="feature-tile tone-lilac" href="#" target="_blank" rel="noopener noreferrer" aria-label="Поставка отдельных позиций"><span class="feature-tile__hover" aria-hidden="true"><i class="arrow"></i></span><h3>Поставка отдельных позиций</h3><p>Подбираем товары под&nbsp;характеристики, бюджет, нормативные требования и&nbsp;условия закупки.</p></a>
+          <a class="feature-tile tone-blue" href="#" target="_blank" rel="noopener noreferrer" aria-label="Монтаж и сервис на объекте"><span class="feature-tile__hover" aria-hidden="true"><i class="arrow"></i></span><h3>Монтаж и&nbsp;сервис на&nbsp;объекте</h3><p>Организуем разгрузку, сборку, монтаж, расстановку и&nbsp;гарантийное обслуживание.</p></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process" id="process">
+      <div class="shell">
+        <div class="section-head section-head--split process__head">
+          <div class="section-intro">
+            <h2>Не&nbsp;просто поставляем позиции<br>— доводим оснащение до&nbsp;результата</h2>
+            <p>Для&nbsp;образовательного объекта недостаточно найти подходящие товары. Нужно проверить исходные данные, собрать совместимую спецификацию, уложиться в&nbsp;бюджет и&nbsp;сроки, организовать поставку, монтаж и&nbsp;подготовить документы для&nbsp;приёмки.</p>
+          </div>
+          <a class="button button--soft" href="#calculator" data-roll-fill-button>
+            <span data-roll-fill-label>Рассчитать оснащение</span>
+            <i class="arrow" data-roll-fill-icon aria-hidden="true"></i>
+          </a>
+        </div>
+        <div class="process__track card-scroll" data-drag-scroll>
+          <div class="process__rail">
+            <article class="process-card"><div class="asset media-placeholder"></div><h3>1. Изучаем требования</h3><p>Получаем ТХ, проект, ведомость помещений, список позиций или описание объекта.</p></article>
+            <article class="process-card"><div class="asset media-placeholder"></div><h3>2. Проверяем исходные данные</h3><p>Находим неточности, недостающие позиции и&nbsp;возможные несоответствия требованиям объекта.</p></article>
+            <article class="process-card"><div class="asset media-placeholder"></div><h3>3. Готовим КП и&nbsp;спецификацию</h3><p>Подбираем мебель и&nbsp;оборудование, предлагаем совместимые решения и&nbsp;фиксируем состав поставки.</p></article>
+            <article class="process-card"><div class="asset media-placeholder"></div><h3>4. Производим и&nbsp;комплектуем</h3><p>Изготавливаем мебель собственного производства и&nbsp;комплектуем оборудование поставщиков.</p></article>
+            <article class="process-card"><div class="asset media-placeholder"></div><h3>5. Доставляем и&nbsp;монтируем</h3><p>Организуем логистику, разгрузку, сборку, монтаж и&nbsp;расстановку на&nbsp;объекте.</p></article>
+            <article class="process-card"><div class="asset media-placeholder"></div><h3>6. Передаём документы</h3><p>Готовим договор, спецификации, сертификаты, декларации, акты и&nbsp;гарантийные документы.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section directions" id="directions" data-directions-hover>
+      <div class="shell directions__grid">
+        <div class="directions__side">
+          <h2>Выберите направление под&nbsp;вашу задачу</h2>
+          <a class="button button--soft" href="#lead-modal" data-lead-open data-roll-fill-button>
+            <span data-roll-fill-label>Оставить заявку</span>
+            <i class="arrow" data-roll-fill-icon aria-hidden="true"></i>
+          </a>
+          <div class="directions__media media-placeholder" data-directions-media aria-hidden="true">
+            <div class="directions__media-layer is-active" data-directions-layer style="background-image:url('assets/images/turnkey.png')"></div>
+            <div class="directions__media-layer" data-directions-layer></div>
+          </div>
+        </div>
+        <div class="directions__content">
+          <p>От&nbsp;комплексной комплектации объекта до&nbsp;поставки отдельных позиций, производства мебели и&nbsp;сервисных работ.</p>
+          <a href="#turnkey" data-directions-image="assets/images/turnkey.png"><strong>Комплектация под&nbsp;ключ</strong><span>Новые объекты, капитальный ремонт и&nbsp;закупки по&nbsp;ТХ</span></a>
+          <a href="#rooms" data-directions-image="assets/images/9b4e9d63f04aae80f91df27e6404b7b8bbda1512.png"><strong>Готовые помещения</strong><span>Комплекты для&nbsp;классов и&nbsp;функциональных зон</span></a>
+          <a href="#catalog" data-directions-image="assets/images/45fef591586256c3174435922ff64f88886a1f43.png"><strong>Каталог товаров</strong><span>Мебель и&nbsp;оборудование для&nbsp;точечного подбора</span></a>
+          <a href="#production" data-directions-image="assets/images/production-saw.png?v=2"><strong>Производство мебели</strong><span>Серийные и&nbsp;нестандартные решения</span></a>
+          <a href="#production-service" data-directions-image="assets/images/062dbe034c38cedd930ada50eee9f5bb66a04140.png"><strong>Сервис</strong><span>Доставка, сборка, монтаж и&nbsp;гарантия</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="image-cta image-cta--first" id="turnkey" data-turnkey-rotator>
+      <div class="image-cta__media media-placeholder media-placeholder--dark" data-turnkey-rotator-media>
+        <div class="image-cta__media-layer" data-turnkey-rotator-media-layer aria-hidden="true"></div>
+        <div class="image-cta__media-layer" data-turnkey-rotator-media-layer aria-hidden="true"></div>
+      </div>
+      <div class="shell image-cta__inner">
+        <div class="image-cta__copy">
+          <h2>Закрываем оснащение объекта целиком — от&nbsp;проверки ТХ до&nbsp;монтажа и&nbsp;документов</h2>
+          <p>Подбираем мебель и&nbsp;оборудование, производим собственные позиции, организуем поставку, сборку и&nbsp;передаём документы для&nbsp;приёмки.</p>
+          <a class="button button--orange" href="#calculator" data-roll-fill-button>
+            <span data-roll-fill-label>Рассчитать оснащение</span>
+            <i class="arrow" data-roll-fill-icon aria-hidden="true"></i>
+          </a>
+        </div>
+        <div class="image-cta__note glass-card" data-turnkey-rotator-hover>
+          <div class="image-cta__note-viewport" data-turnkey-rotator-viewport>
+            <div class="image-cta__note-set" data-turnkey-rotator-set data-rotator-bg-image="assets/images/turnkey.png">
+              <span>Школы</span>
+              <span>Учебные кабинеты, лаборатории, библиотеки.</span>
+              <span>Рекреации и&nbsp;административные пространства.</span>
+            </div>
+            <div class="image-cta__note-set" data-turnkey-rotator-set data-rotator-bg-image="assets/images/b28ea68e42f9f41e273845afb7f1184a26b778d2.png">
+              <span>Детские сады</span>
+              <span>Групповые, спальни, игровые и&nbsp;развивающие зоны</span>
+              <span>Пищеблоки, раздевалки и&nbsp;пространства общего пользования</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section rooms" id="rooms">
+      <div class="shell">
+        <div class="section-head section-head--three">
+          <div class="section-intro"><h2>Не&nbsp;собирайте помещение вручную<br>из&nbsp;десятков позиций</h2><p>Выберите тип помещения. Комплект можно адаптировать под&nbsp;площадь, количество мест, бюджет и&nbsp;требования объекта.</p></div>
+          <a class="button button--soft" href="#" data-roll-fill-button>
+            <span data-roll-fill-label>Смотреть все помещения</span>
+            <i class="arrow" data-roll-fill-icon aria-hidden="true"></i>
+          </a>
+        </div>
+        <div class="rooms__grid" data-drag-scroll>
+          <article class="room-card"><div class="asset media-placeholder"></div><h3>Школьные классы</h3><p>Комплекты мебели и&nbsp;оборудования для&nbsp;учебных кабинетов.</p></article>
+          <article class="room-card"><div class="asset media-placeholder"></div><h3>Сенсорные комнаты</h3><p>Решения для&nbsp;психологов, логопедов и&nbsp;коррекционных занятий.</p></article>
+          <article class="room-card"><div class="asset media-placeholder"></div><h3>Пищеблоки</h3><p>Комплекты для&nbsp;детских садов, школ и&nbsp;столовых зон.</p></article>
+          <article class="room-card"><div class="asset media-placeholder"></div><h3>Спальни</h3><p>Решения для&nbsp;детских садов, кампусов и&nbsp;комнат отдыха.</p></article>
+          <article class="room-card"><div class="asset media-placeholder"></div><h3>Игровые комнаты</h3><p>Мебель, игровые зоны и&nbsp;тематические комплекты.</p></article>
+          <article class="room-card"><div class="asset media-placeholder"></div><h3>Библиотеки нового формата</h3><p>Пространства для&nbsp;чтения, отдыха и&nbsp;самостоятельной работы.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section catalog" id="catalog">
+      <div class="shell">
+        <div class="section-head section-head--three">
+          <div class="section-intro"><h2>Популярные позиции для&nbsp;оснащения объектов</h2><p>Собрали категории, которые чаще всего входят в&nbsp;комплектацию школ, детских садов и&nbsp;социальных объектов. Полный ассортимент доступен в&nbsp;каталоге.</p></div>
+          <a class="button button--soft" href="#" data-roll-fill-button>
+            <span data-roll-fill-label>Смотреть все товары</span>
+            <i class="arrow" data-roll-fill-icon aria-hidden="true"></i>
+          </a>
+        </div>
+        <div class="catalog__grid" data-drag-scroll>
+          <article class="product-card"><div class="asset media-placeholder"></div><h3>Школьная мебель</h3><p>Парты, стулья, шкафы, учительские столы и&nbsp;системы хранения.</p></article>
+          <article class="product-card"><div class="asset media-placeholder"></div><h3>Мебель для&nbsp;детских садов</h3><p>Кровати, шкафчики, столы, стулья, игровые зоны и&nbsp;мебель по&nbsp;возрастным группам.</p></article>
+          <article class="product-card"><div class="asset media-placeholder"></div><h3>Интерактивное оборудование</h3><p>Панели, доски, проекторы и&nbsp;оборудование для&nbsp;современных классов.</p></article>
+          <article class="product-card"><div class="asset media-placeholder"></div><h3>Кабинеты физики, химии и&nbsp;биологии</h3><p>Мебель, демонстрационное оборудование, лабораторные комплекты и&nbsp;хранение.</p></article>
+          <article class="product-card"><div class="asset media-placeholder"></div><h3>Пищеблоки и&nbsp;столовые</h3><p>Оборудование, мебель и&nbsp;инвентарь для&nbsp;школьных и&nbsp;дошкольных пищеблоков.</p></article>
+          <article class="product-card"><div class="asset media-placeholder"></div><h3>Сенсорные и&nbsp;коррекционные комнаты</h3><p>Оборудование для&nbsp;психологов, логопедов и&nbsp;коррекционных занятий.</p></article>
+          <article class="product-card"><div class="asset media-placeholder"></div><h3>Спортивное оборудование</h3><p>Инвентарь, оборудование для&nbsp;залов и&nbsp;зон физической активности.</p></article>
+          <article class="product-card"><div class="asset media-placeholder"></div><h3>Рекреации и&nbsp;общественные зоны</h3><p>Мебель для&nbsp;коридоров, холлов, библиотек и&nbsp;зон ожидания.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wellness" id="wellness">
+      <div class="shell">
+        <div class="section-head section-head--three">
+          <div class="section-intro">
+            <h2>Мебельное оснащение оздоровительных учреждений</h2>
+            <p>Санатории, реабилитационные центры и&nbsp;социальные объекты отдыха. Подбираем, производим и&nbsp;монтируем мебель для&nbsp;номеров, зон персонала и&nbsp;административных помещений — без медицинской техники, только мебельная инфраструктура объекта.</p>
+          </div>
+          <a class="button button--soft" href="#lead-modal" data-lead-open data-roll-fill-button>
+            <span data-roll-fill-label>Рассчитать оснащение</span>
+            <i class="arrow" data-roll-fill-icon aria-hidden="true"></i>
+          </a>
+        </div>
+        <div class="wellness__intro">
+          <div class="wellness__media media-placeholder"></div>
+          <div class="wellness__copy">
+            <h3>Закрываем мебельную часть объекта целиком</h3>
+            <p>Анализируем помещения, собираем комплектацию, производим, поставляем, монтируем и&nbsp;готовим закрывающие документы. Планируем поставку с&nbsp;учётом этапов объекта и&nbsp;сроков ввода в&nbsp;эксплуатацию.</p>
+            <ul class="line-list">
+              <li>Номера и&nbsp;жилые блоки</li>
+              <li>Административные и&nbsp;рабочие зоны</li>
+              <li>Комнаты персонала и&nbsp;зоны отдыха</li>
+              <li>Хозяйственные помещения и&nbsp;хранение</li>
+            </ul>
+          </div>
+        </div>
+        <div class="wellness__track" data-drag-scroll>
+          <article class="wellness-card"><div class="asset media-placeholder"></div><h3>Административные помещения</h3><p>Рабочие места, переговорные зоны, мебель для&nbsp;документов, хранения и&nbsp;организации рабочего пространства.</p></article>
+          <article class="wellness-card"><div class="asset media-placeholder"></div><h3>Номера для&nbsp;проживания</h3><p>Кровати, прикроватные тумбы, шкафы, комоды, столы, стулья, мягкая мебель и&nbsp;решения для&nbsp;хранения личных вещей.</p></article>
+          <article class="wellness-card"><div class="asset media-placeholder"></div><h3>Кабинеты специалистов и&nbsp;реабилитационные пространства</h3><p>Рабочие столы, шкафы, кушетки, тумбы, специализированная мебель для&nbsp;приёма, диагностики и&nbsp;проведения восстановительных процедур.</p></article>
+          <article class="wellness-card"><div class="asset media-placeholder"></div><h3>Хозяйственные помещения</h3><p>Стеллажи, шкафы, тумбы, мебель для&nbsp;хранения инвентаря и&nbsp;организации хозяйственных процессов.</p></article>
+          <article class="wellness-card"><div class="asset media-placeholder"></div><h3>Комнаты отдыха и&nbsp;зоны для&nbsp;персонала</h3><p>Столы, стулья, шкафы, кухонные зоны, мягкая мебель и&nbsp;решения для&nbsp;комфортного отдыха сотрудников.</p></article>
+          <article class="wellness-card"><div class="asset media-placeholder"></div><h3>Регистратуры и&nbsp;зоны ожидания</h3><p>Стойки регистрации, кресла, диваны, журнальные столики, навигационные и&nbsp;вспомогательные элементы.</p></article>
+        </div>
+        <div class="slider-ui">
+          <div class="slider-ui__dots" aria-label="Пагинация зон"></div>
+          <div class="slider-ui__actions"><button type="button" aria-label="Назад">←</button><button type="button" aria-label="Вперёд">→</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section production" id="production">
+      <div class="shell production__grid">
+        <div class="production__media media-placeholder"></div>
+        <div class="production__content">
+          <h2>Производство и&nbsp;сервис внутри одной системы</h2>
+          <p>Собственное производство — не&nbsp;аутсорс. Сами управляем сроками, мощностями и&nbsp;индивидуальностью проекта, а&nbsp;бюджет не&nbsp;размывается на&nbsp;подрядные цеха. Поэтому можем быстрее подстраиваться под&nbsp;объект и&nbsp;держать качество в&nbsp;одних руках.</p>
+          <ul class="line-list">
+            <li>Собственный отдел проектирования</li><li>Обработка ЛДСП, МДФ, дерева и&nbsp;металла</li><li>Покраска и&nbsp;изготовление металлоконструкций</li><li>Обязательная сертификация продукции</li><li>Возможность наращивать объёмы под&nbsp;крупные заказы</li><li>Баланс между&nbsp;стоимостью, качеством и&nbsp;сроками</li><li>24 месяца гарантии на&nbsp;мебель</li>
+          </ul>
+          <a class="button button--white" href="#" data-roll-fill-button>
+            <span data-roll-fill-label>Посмотреть производство</span>
+            <i class="arrow" data-roll-fill-icon aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="image-cta team production-service" id="production-service">
+      <div class="image-cta__media media-placeholder media-placeholder--dark"></div>
+      <div class="shell team__inner">
+        <div class="team__stats glass-card">
+          <div><strong>4 цеха</strong><span>Полного цикла производства</span><strong>24 месяца</strong><span>Гарантии на&nbsp;мебель</span></div>
+          <div><strong>1500 м²</strong><span>Производственных площадей</span><strong>Собственный</strong><span>Отдел проектирования</span></div>
+        </div>
+        <div class="team__footer">
+          <div class="team__copy">
+            <h2>Сервисная служба, которая не&nbsp;исчезает после сдачи</h2>
+            <p>Когда объект сдан, у&nbsp;большинства поставщиков сопровождение заканчивается. У&nbsp;нас за&nbsp;проектом остаётся отдельная сервисная команда — на&nbsp;связи, с&nbsp;выездами на&nbsp;объект и&nbsp;поддержкой без&nbsp;ограничения по&nbsp;сроку.</p>
+            <a class="button button--orange" href="#lead-modal" data-lead-open data-roll-fill-button>
+              <span data-roll-fill-label>Узнать о&nbsp;сервисной службе</span>
+              <i class="arrow" data-roll-fill-icon aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="team__help glass-card" data-hero-facts-rotator data-cycle-delay="3000">
+            <div class="hero__facts-viewport" data-hero-facts-viewport>
+              <div class="hero__facts-set" data-hero-facts-set>
+                <p><strong>Ввод в&nbsp;эксплуатацию</strong><span>Доводим оснащение до&nbsp;рабочего состояния на&nbsp;объекте</span></p>
+                <p><strong>Пищеблоки</strong><span>Обслуживание кухонного оборудования и&nbsp;линий раздачи</span></p>
+                <p><strong>Вытяжки и&nbsp;вентиляция</strong><span>Наладка, ремонт и&nbsp;сопровождение систем</span></p>
+              </div>
+              <div class="hero__facts-set" data-hero-facts-set>
+                <p><strong>Интерактив и&nbsp;техника</strong><span>Панели, доски, проекторы и&nbsp;периферия</span></p>
+                <p><strong>Монтаж и&nbsp;расстановка</strong><span>Сборка, установка и&nbsp;корректировка на&nbsp;месте</span></p>
+                <p><strong>После сдачи объекта</strong><span>Консультации и&nbsp;выезды без&nbsp;ограничения по&nbsp;сроку</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="shell">
+        <div class="section-head section-head--three">
+          <div class="section-intro"><h2>Оснащали школы, детские сады и&nbsp;социальные объекты в&nbsp;58 городах и&nbsp;Таджикистане</h2><p>Показываем тип объекта, географию и&nbsp;выполненную задачу, чтобы вы могли найти проект, близкий по&nbsp;масштабу и&nbsp;составу работ к&nbsp;вашему.</p></div>
+          <a class="button button--soft" href="#news" data-roll-fill-button>
+            <span data-roll-fill-label>Смотреть все проекты</span>
+            <i class="arrow" data-roll-fill-icon aria-hidden="true"></i>
+          </a>
+        </div>
+        <div class="projects__track" data-drag-scroll>
+          <article class="project-card"><div class="asset media-placeholder"></div><h3>Новая школа на&nbsp;1100 мест<br>Челябинск</h3><p>Комплексное оснащение образовательного объекта мебелью и&nbsp;оборудованием.</p></article>
+          <article class="project-card"><div class="asset media-placeholder"></div><h3>Пять школ и&nbsp;детский сад<br>Таджикистан</h3><p>Поставка и&nbsp;комплектация образовательных учреждений в&nbsp;нескольких городах.</p></article>
+          <article class="project-card"><div class="asset media-placeholder"></div><h3>Частный детский сад «Маленький лидер»<br>Челябинск</h3><p>Оснащение помещений детского сада мебелью и&nbsp;оборудованием.</p></article>
+          <article class="project-card"><div class="asset media-placeholder"></div><h3>Новая школа на&nbsp;1100 мест<br>Челябинск</h3><p>Комплексное оснащение образовательного объекта мебелью и&nbsp;оборудованием.</p></article>
+          <article class="project-card"><div class="asset media-placeholder"></div><h3>Пять школ и&nbsp;детский сад<br>Таджикистан</h3><p>Поставка и&nbsp;комплектация образовательных учреждений в&nbsp;нескольких городах.</p></article>
+          <article class="project-card"><div class="asset media-placeholder"></div><h3>Частный детский сад «Маленький лидер»<br>Челябинск</h3><p>Оснащение помещений детского сада мебелью и&nbsp;оборудованием.</p></article>
+          <article class="project-card"><div class="asset media-placeholder"></div><h3>Новая школа на&nbsp;1100 мест<br>Челябинск</h3><p>Комплексное оснащение образовательного объекта мебелью и&nbsp;оборудованием.</p></article>
+          <article class="project-card"><div class="asset media-placeholder"></div><h3>Пять школ и&nbsp;детский сад<br>Таджикистан</h3><p>Поставка и&nbsp;комплектация образовательных учреждений в&nbsp;нескольких городах.</p></article>
+          <article class="project-card"><div class="asset media-placeholder"></div><h3>Частный детский сад «Маленький лидер»<br>Челябинск</h3><p>Оснащение помещений детского сада мебелью и&nbsp;оборудованием.</p></article>
+          <article class="project-card"><div class="asset media-placeholder"></div><h3>Новая школа на&nbsp;1100 мест<br>Челябинск</h3><p>Комплексное оснащение образовательного объекта мебелью и&nbsp;оборудованием.</p></article>
+          <article class="project-card"><div class="asset media-placeholder"></div><h3>Пять школ и&nbsp;детский сад<br>Таджикистан</h3><p>Поставка и&nbsp;комплектация образовательных учреждений в&nbsp;нескольких городах.</p></article>
+          <article class="project-card"><div class="asset media-placeholder"></div><h3>Частный детский сад «Маленький лидер»<br>Челябинск</h3><p>Оснащение помещений детского сада мебелью и&nbsp;оборудованием.</p></article>
+          <article class="project-card"><div class="asset media-placeholder"></div><h3>Новая школа на&nbsp;1100 мест<br>Челябинск</h3><p>Комплексное оснащение образовательного объекта мебелью и&nbsp;оборудованием.</p></article>
+          <article class="project-card"><div class="asset media-placeholder"></div><h3>Пять школ и&nbsp;детский сад<br>Таджикистан</h3><p>Поставка и&nbsp;комплектация образовательных учреждений в&nbsp;нескольких городах.</p></article>
+          <article class="project-card"><div class="asset media-placeholder"></div><h3>Частный детский сад «Маленький лидер»<br>Челябинск</h3><p>Оснащение помещений детского сада мебелью и&nbsp;оборудованием.</p></article>
+        </div>
+        <div class="slider-ui">
+          <div class="slider-ui__dots" aria-label="Пагинация проектов"></div>
+          <div class="slider-ui__actions"><button type="button" aria-label="Назад">←</button><button type="button" aria-label="Вперёд">→</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section documents" id="documents">
+      <div class="shell">
+        <div class="section-head section-head--split">
+          <div class="section-intro"><h2>Не&nbsp;просто поставляем позиции — доводим оснащение до&nbsp;результата</h2><p>Передаём документы, которые нужны для&nbsp;бухгалтерии, закупки, приёмки и&nbsp;дальнейшей эксплуатации: договор, спецификации, закрывающие документы, сертификаты, декларации и&nbsp;гарантийные обязательства.</p></div>
+          <a class="button button--soft documents__button" href="#" data-roll-fill-button>
+            <span data-roll-fill-label>Смотреть все</span>
+            <i class="arrow" data-roll-fill-icon aria-hidden="true"></i>
+          </a>
+        </div>
+        <div class="documents__grid card-scroll" data-drag-scroll>
+          <article><div class="asset media-placeholder"></div><h3>Сертификаты</h3></article><article><div class="asset media-placeholder"></div><h3>Декларации</h3></article><article><div class="asset media-placeholder"></div><h3>Благодарности</h3></article><article><div class="asset media-placeholder"></div><h3>Реквизиты</h3></article><article><div class="asset media-placeholder"></div><h3>О&nbsp;компании</h3></article><article><div class="asset media-placeholder"></div><h3>141 и&nbsp;838-ФЗ</h3></article>
+        </div>
+        
+      </div>
+    </section>
+
+    <section class="section compliance" id="compliance">
+      <div class="shell compliance__grid">
+        <div class="compliance__media media-placeholder"></div>
+        <div class="compliance__content">
+          <h2>Бесплатно проконсультируем</h2>
+          <div class="compliance__norms">
+            <article><strong>Приказ №&nbsp;838</strong><span>Перечень оснащения</span></article>
+            <article><strong>ФГОС</strong><span>Требования к&nbsp;образовательным пространствам</span></article>
+            <article><strong>СанПиН</strong><span>Безопасность и&nbsp;гигиена помещений</span></article>
+            <article><strong>44‑ФЗ</strong><span>Государственные закупки</span></article>
+            <article><strong>223‑ФЗ</strong><span>Закупки отдельных видов юрлиц</span></article>
+            <article><strong>58+ регионов</strong><span>Поставка и&nbsp;монтаж по&nbsp;всей России</span></article>
+          </div>
+          <a class="button button--soft" href="#lead-modal" data-lead-open data-roll-fill-button>
+            <span data-roll-fill-label>Получить консультацию</span>
+            <i class="arrow" data-roll-fill-icon aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section advantages" id="advantages">
+      <div class="shell">
+        <div class="section-head">
+          <div class="section-intro">
+            <h2>Преимущества работы с&nbsp;РиалТорг</h2>
+            <p>«РиалТорг» — российский интегратор комплексного оснащения образовательных учреждений: детских садов, школ, гимназий, колледжей, училищ, вузов и&nbsp;академий. Работаем под&nbsp;ключ — от&nbsp;сметы и&nbsp;подбора решений до&nbsp;сдачи объекта и&nbsp;гарантийного обслуживания.</p>
+          </div>
+        </div>
+        <div class="advantages__grid">
+          <article>
+            <div class="advantages__icon" aria-hidden="true"><i data-lucide="package"></i></div>
+            <div>
+              <strong>Комплектация под&nbsp;ключ</strong>
+              <span>Лучшие решения из&nbsp;одних рук: подбор, поставка, монтаж и&nbsp;закрывающие документы.</span>
+            </div>
+          </article>
+          <article>
+            <div class="advantages__icon" aria-hidden="true"><i data-lucide="scroll-text"></i></div>
+            <div>
+              <strong>Оснащение по&nbsp;Приказу №&nbsp;838</strong>
+              <span>В&nbsp;сжатые сроки и&nbsp;в&nbsp;рамках сметы — с&nbsp;пакетом документов для&nbsp;госкомиссии.</span>
+            </div>
+          </article>
+          <article>
+            <div class="advantages__icon" aria-hidden="true"><i data-lucide="factory"></i></div>
+            <div>
+              <strong>Своё производство и&nbsp;сервис</strong>
+              <span>Собственная мебель, производственные площади и&nbsp;сервисная служба на&nbsp;объекте.</span>
+            </div>
+          </article>
+          <article>
+            <div class="advantages__icon" aria-hidden="true"><i data-lucide="clipboard-check"></i></div>
+            <div>
+              <strong>Капремонт по&nbsp;нормативам</strong>
+              <span>Поставка по&nbsp;требованиям 44‑ФЗ и&nbsp;нормативным перечням с&nbsp;полной документацией.</span>
+            </div>
+          </article>
+          <article>
+            <div class="advantages__icon" aria-hidden="true"><i data-lucide="map-pinned"></i></div>
+            <div>
+              <strong>География поставок</strong>
+              <span>Работаем по&nbsp;России и&nbsp;в&nbsp;ближнем зарубежье, включая удалённые регионы.</span>
+            </div>
+          </article>
+          <article>
+            <div class="advantages__icon" aria-hidden="true"><i data-lucide="school"></i></div>
+            <div>
+              <strong>500+ учреждений</strong>
+              <span>Опыт оснащения детских садов, школ, колледжей, вузов и&nbsp;социальных объектов.</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section expert" id="expert">
+      <div class="shell expert__grid">
+        <div class="expert__media media-placeholder"></div>
+        <div class="expert__content">
+          <h2>Есть вопросы по&nbsp;оснащению?</h2>
+          <p>Наша команда всегда готова помочь. Сориентируем по&nbsp;Приказу № 838, составу перечня и&nbsp;порядку закупки: что входит, какие правила действуют и&nbsp;на&nbsp;что обратить внимание заказчику.</p>
+          <div class="benefit benefit--search"><span class="benefit__icon" aria-hidden="true"></span><div><h3>Подготовка ТХ без&nbsp;замечаний</h3><p>Подскажем, как грамотно сформировать технические характеристики и&nbsp;какое оборудование должно быть в&nbsp;Реестре Минпромторга.</p></div></div>
+          <div class="benefit benefit--document"><span class="benefit__icon" aria-hidden="true"></span><div><h3>Приёмка надзорными органами</h3><p>Поможем пройти проверку контролирующих органов с&nbsp;первого раза, без&nbsp;замечаний.</p></div></div>
+          <a class="button button--soft" href="#lead-modal" data-lead-open data-roll-fill-button>
+            <span data-roll-fill-label>Оставить заявку</span>
+            <i class="arrow" data-roll-fill-icon aria-hidden="true"></i>
+          </a>
+          <div class="contact"><strong>8 800 350-09-24 · office@rialtorg.ru</strong><span>Анна Метальникова — руководитель отдела продаж<br>Минимальная сумма заказа: от&nbsp;200 000 ₽</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="image-cta team" id="about">
+      <div class="image-cta__media media-placeholder media-placeholder--dark"></div>
+      <div class="shell team__inner">
+        <div class="team__stats glass-card">
+          <div><strong>С&nbsp;2008 года</strong><span>Оснащаем образовательные и&nbsp;социальные объекты</span><strong>500+ учреждений</strong><span>Укомплектованы мебелью и&nbsp;оборудованием</span></div>
+          <div><strong>1500 м²</strong><span>Собственных производственных площадей</span><strong>Полный цикл</strong><span>У&nbsp;одного подрядчика</span></div>
+        </div>
+        <div class="team__footer">
+          <div class="team__copy">
+            <h2>Семейная компания с&nbsp;большой командой и&nbsp;историей</h2>
+            <p>«РиалТорг» развивают собственники, которые лично участвуют в&nbsp;жизни компании, проектах и&nbsp;работе команды. За&nbsp;подбором, производством, поставкой и&nbsp;монтажом стоят специалисты, которые отвечают за&nbsp;результат на&nbsp;каждом этапе.</p>
+            <div class="actions">
+              <a class="button button--orange" href="#lead-modal" data-lead-open data-roll-fill-button>
+                <span data-roll-fill-label>Консультация по&nbsp;проекту</span>
+                <i class="arrow" data-roll-fill-icon aria-hidden="true"></i>
+              </a>
+              <a class="button button--glass" href="#" data-roll-fill-button>
+                <span data-roll-fill-label>Узнать историю РиалТорг</span>
+              </a>
+            </div>
+          </div>
+          <blockquote class="team__quote glass-card">Елена, генеральный директор<br><br>«Для&nbsp;нас важно не&nbsp;просто поставить мебель и&nbsp;оборудование, а&nbsp;создать готовое пространство, за&nbsp;которое мы можем отвечать лично»</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section news" id="news">
+      <div class="shell">
+        <div class="section-head section-head--three">
+          <div class="section-intro"><h2>Новости компании и&nbsp;завершённые объекты</h2><p>Публикуем новые поставки, завершённые проекты, обновления каталога, события команды и&nbsp;примеры реализованных пространств.</p></div>
+          <a class="button button--white" href="#" data-roll-fill-button>
+            <span data-roll-fill-label>Смотреть все новости</span>
+            <i class="arrow" data-roll-fill-icon aria-hidden="true"></i>
+          </a>
+        </div>
+        <div class="news__grid card-scroll" data-drag-scroll>
+          <article class="news-card"><div class="asset media-placeholder"></div><h3>«Оплот-ТВ» из&nbsp;Донецка про&nbsp;наш объект — детский сад №&nbsp;328</h3><p>Наша компания привезла, собрала, установила: пищеблок, мебель для&nbsp;игровых, спален, кабинетов, спортовары, мягкий инвентарь и&nbsp;многое другое… Подробнее смотрите в&nbsp;видео</p></article>
+          <article class="news-card"><div class="asset media-placeholder"></div><h3>Новая школа на&nbsp;1100 мест. Челябинск</h3><p>Поставили и&nbsp;смонтировали мебель, интерактивное, лабораторное, спортивное и&nbsp;пищевое оборудование для&nbsp;полноценного запуска школы.</p></article>
+          <article class="news-card"><div class="asset media-placeholder"></div><h3>Образовательный центр на&nbsp;800 мест. Миасс</h3><p>Оснастили единый образовательный комплекс: школу на&nbsp;640 учеников и&nbsp;детский сад на&nbsp;160 воспитанников.</p></article>
+          <article class="news-card"><div class="asset media-placeholder"></div><h3>Детский сад «Маленький лидер». Челябинск</h3><p>Изготовили мебель в&nbsp;мягкой пастельной палитре, оборудовали пищеблок, спортивный зал со&nbsp;скалодромом и&nbsp;сенсорную комнату.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section calculator" id="calculator">
+      <div class="shell calculator__grid">
+        <div class="calculator__side">
+          <h2>Рассчитайте ориентировочную стоимость оснащения</h2>
+          <p>Ответьте на&nbsp;3 коротких вопроса — ориентир «от» уточнится с&nbsp;каждым шагом. Точную смету подготовим после ТХ или списка помещений.</p>
+          <div class="calculator__preview">
+            <div class="calculator__result" data-calc-result>
+              <span class="calculator__result-label">Ориентир стоимости</span>
+              <strong class="calculator__result-price" data-calc-price>от&nbsp;380 000 ₽</strong>
+              <span class="calculator__result-note" data-calc-note>Стартовый ориентир по&nbsp;объёму работ</span>
+            </div>
+            <div class="calculator__media" data-calc-media aria-hidden="true"></div>
+          </div>
+        </div>
+        <div class="calculator__content">
+          <div class="calculator__progress" aria-hidden="true">
+            <span class="calculator__progress-fill" data-calc-progress></span>
+          </div>
+          <p class="calculator__step-label"><span data-calc-step-index>1</span> / 3</p>
+
+          <div class="calculator__steps" data-calc-steps>
+            <fieldset class="calculator__step is-active" data-calc-step="0">
+              <legend>Что именно нужно оснастить?</legend>
+              <div class="calculator__options">
+                <label class="calculator__option"><input type="radio" name="calc-scope" value="one" checked><span>Одно помещение</span></label>
+                <label class="calculator__option"><input type="radio" name="calc-scope" value="several"><span>Несколько помещений</span></label>
+                <label class="calculator__option"><input type="radio" name="calc-scope" value="full"><span>Комплекс по&nbsp;всему объекту</span></label>
+                <label class="calculator__option"><input type="radio" name="calc-scope" value="items"><span>Отдельные позиции</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="calculator__step" data-calc-step="1" hidden>
+              <legend>Какой объект?</legend>
+              <div class="calculator__options">
+                <label class="calculator__option"><input type="radio" name="calc-object" value="kindergarten" checked><span>Детский сад</span></label>
+                <label class="calculator__option"><input type="radio" name="calc-object" value="school"><span>Школа</span></label>
+                <label class="calculator__option"><input type="radio" name="calc-object" value="social"><span>Социальный объект</span></label>
+                <label class="calculator__option"><input type="radio" name="calc-object" value="campus"><span>Кампус / колледж</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="calculator__step" data-calc-step="2" hidden>
+              <legend>Что нужно включить?</legend>
+              <div class="calculator__options">
+                <label class="calculator__option"><input type="radio" name="calc-pack" value="furniture" checked><span>Только мебель</span></label>
+                <label class="calculator__option"><input type="radio" name="calc-pack" value="equip"><span>Мебель и&nbsp;оборудование</span></label>
+                <label class="calculator__option"><input type="radio" name="calc-pack" value="turnkey"><span>Под&nbsp;ключ с&nbsp;монтажом</span></label>
+                <label class="calculator__option"><input type="radio" name="calc-pack" value="docs"><span>С&nbsp;документами и&nbsp;сервисом</span></label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="calculator__nav">
+            <button class="button button--soft" type="button" data-calc-prev hidden>
+              <span>Назад</span>
+            </button>
+            <button class="button button--soft" type="button" data-calc-next>
+              <span>Далее</span>
+              <i class="arrow" aria-hidden="true"></i>
+            </button>
+            <a class="button button--orange" href="#lead-modal" data-lead-open data-calc-finish hidden data-roll-fill-button>
+              <span data-roll-fill-label>Получить точный расчёт</span>
+              <i class="arrow" data-roll-fill-icon aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials" id="testimonials">
+      <div class="shell">
+        <div class="section-head section-head--three">
+          <div class="section-intro"><h2>Наша приверженность качеству</h2><p>Ответственное отношение к&nbsp;поставленным задачам, умение слышать и&nbsp;понимать желания заказчика подтверждаются благодарностями от&nbsp;наших клиентов и&nbsp;партнеров.</p></div>
+          <a class="button button--soft" href="#" data-roll-fill-button> 
+            <span data-roll-fill-label>Все благодарности</span>
+            <i class="arrow" data-roll-fill-icon aria-hidden="true"></i>
+          </a>
+        </div>
+        <div class="testimonials__grid card-scroll" data-drag-scroll>
+          <article><div class="asset media-placeholder"></div></article>
+          <article><div class="asset media-placeholder"></div></article>
+          <article><div class="asset media-placeholder"></div></article>
+          <article><div class="asset media-placeholder"></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section request" id="request">
+      <div class="shell request__grid">
+        <div class="request__side">
+          <h2>Есть ТХ, спецификация или список помещений?</h2>
+          <div class="request__portrait">
+            <img src="assets/images/anna-metalnikova.jpg" alt="Анна Метальникова — руководитель отдела продаж" width="1024" height="696" decoding="async" loading="lazy">
+          </div>
+          <div class="contact"><strong>8 800 350-09-24 · office@rialtorg.ru</strong><span>Анна Метальникова — руководитель отдела продаж<br>Минимальная сумма заказа: от&nbsp;200 000 ₽</span></div>
+        </div>
+        <div class="request__content"><p>Оставьте заявку — мы посмотрим задачу, подберём решения и&nbsp;подготовим предварительный расчёт. Можно приложить ТХ, проект, ведомость, список помещений или просто описать объект.</p>
+          <form class="hero__form hero__form--light glass-card" id="request-lead" action="#" method="post">
+            <h2 class="hero__form-title">Получите предварительный расчёт</h2>
+            <label class="hero__form-field">
+              <span>Имя</span>
+              <input type="text" name="name" placeholder="Имя" autocomplete="name" required>
+            </label>
+            <label class="hero__form-field">
+              <span>Телефон</span>
+              <input type="tel" name="phone" placeholder="Телефон" autocomplete="tel" required>
+            </label>
+            <label class="hero__form-file">
+              <input type="file" name="attachment" accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png,.zip" data-hero-file>
+              <span class="hero__form-file-icon" aria-hidden="true"></span>
+              <span class="hero__form-file-label" data-hero-file-label>Прикрепить ТХ или ведомость</span>
+            </label>
+            <button class="button button--orange" type="submit" data-roll-fill-button>
+              <span data-roll-fill-label>Отправить на&nbsp;расчёт</span>
+              <i class="arrow" data-roll-fill-icon aria-hidden="true"></i>
+            </button>
+            <p class="hero__form-note">Ответим в&nbsp;течение 2 рабочих дней</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="shell">
+        <div class="faq__intro">
+          <h2>Ответы на&nbsp;главные вопросы</h2>
+          <p>Для&nbsp;образовательного объекта недостаточно найти подходящие товары. Нужно проверить исходные данные, собрать совместимую спецификацию, уложиться в&nbsp;бюджет и&nbsp;сроки, организовать поставку и&nbsp;подготовить документы для&nbsp;приёмки.</p>
+        </div>
+        <div class="accordion">
+          <article><button type="button">Как вы осуществляете монтаж оборудования? Справляетесь сами или нанимаете сотрудников на&nbsp;местах?<i>+</i></button><div class="accordion__answer"><p>И&nbsp;сборку, и&nbsp;монтаж всей поставляемой продукции мы производим силами собственной сервисной службы и&nbsp;мы гордимся ей. У&nbsp;нас работают специалисты с&nbsp;большим опытом и&nbsp;интересом к&nbsp;своей работе. Количество новых задач для&nbsp;быстрого разрешения, с&nbsp;которыми они встречаются на&nbsp;каждом проекте, побуждает к&nbsp;постоянному саморазвитию и&nbsp;концептуальным решениям. Опыт копится, анализируется и&nbsp;структурируется с&nbsp;каждым проектом.</p><p>Есть и&nbsp;особые обстоятельства – крайне удаленные объекты. Например, в&nbsp;Республике Саха или в&nbsp;странах ближнего зарубежья, или экстремально короткий срок на&nbsp;монтажные работы, при&nbsp;которых в&nbsp;команду к&nbsp;нашим специалистам встают «вольнонаёмные» помощники. Результатом их работы, контролем за&nbsp;техникой безопасности, дисциплиной и&nbsp;качеством управляет исключительно наш начальник участка и&nbsp;сотрудники из&nbsp;штатной команды сервисной службы «РиалТорг».</p></div></article>
+          <article><button type="button">Что будете делать, если сроки реализации проекта сократятся или наоборот увеличатся?<i>+</i></button><div class="accordion__answer"><p>Такое происходит гораздо чаще, чем вы думаете, задавая этот вопрос. При&nbsp;ведении проектов комплексно, не&nbsp;запланированных ситуаций, с&nbsp;которыми нам приходилось сталкиваться достаточно много. Если называть вещи своими именами – на&nbsp;каждом проекте.</p><p>Для&nbsp;решения у&nbsp;нас есть масса инструментов, опыт и&nbsp;креатив. Например, одна из&nbsp;базовых ценностей всей нашей команды – ФОКУС НА&nbsp;РЕЗУЛЬТАТ. Мы всегда держим в&nbsp;уме конечную цель, объективно замечаем и&nbsp;учитываем реальность вокруг себя и&nbsp;планомерно совершаем действия по&nbsp;ее достижению. Не&nbsp;переключаясь на&nbsp;обстоятельства. Тогда и&nbsp;не&nbsp;надо уже решать конкретный вопрос – что делать, если… Берем и&nbsp;делаем, РЕШАЕМ И&nbsp;ДОСТИГАЕМ.</p></div></article>
+          <article><button type="button">Насколько глубоко вы прорабатываете раздел ТХ, имеете опыт общения со&nbsp;смежными подрядчиками — электрики, сантехники, вентиляция?<i>+</i></button><div class="accordion__answer"><p>Настолько глубоко, чтобы нести ответственность за&nbsp;конечный результат. Чтобы объект был принят комиссиями, отвечал требованиям законодательства РФ, а&nbsp;Заказчику не&nbsp;пришлось взрывать пол и&nbsp;заводить коммуникации за&nbsp;неделю до&nbsp;праздничного открытия Губернатором.</p></div></article>
+          <article><button type="button">Почему вы берете в&nbsp;работу только комплексные поставки? У&nbsp;вас же&nbsp;не&nbsp;может быть самых низких цен на&nbsp;компьютеры и&nbsp;стаканы, вы ведь производите мебель?<i>+</i></button><div class="accordion__answer"><p>Потому что МЫ ПРОДАЕМ РЕШЕНИЕ. Сначала его изобретаем, затем защищаем и&nbsp;реализуем в&nbsp;жизнь. Мы, по&nbsp;сути «единое окно» для&nbsp;своего Заказчика. Берем 100% ответственности. И&nbsp;бережно «ведем за&nbsp;руку» к&nbsp;цели.</p><p>В&nbsp;мире сформировался общий тренд на&nbsp;«единое окно», большой запрос на&nbsp;системность. Это хорошо видно на&nbsp;примере интегративного направления в&nbsp;медицине. Теперь врачи обучаются смотреть на&nbsp;организм, как на&nbsp;целое, открывают все новые и&nbsp;новые взаимосвязи, а&nbsp;не&nbsp;линейные цепочки причина-следствие. Результат для&nbsp;здоровья получается качественно иной, и, безусловно, там, где проблема глубинная, подключают высококлассного врача-специалиста, с&nbsp;опытом решения именно этой проблемы. Он инициирует, побуждает к&nbsp;верным действиям, обозначает направление в&nbsp;рамках возможных вариантов и&nbsp;объединяет это в&nbsp;стратегию, все равно основной врач, который ведет пациента в&nbsp;интегративном подходе.</p><p>Мы работаем абсолютно в&nbsp;той же&nbsp;парадигме – смотрим на&nbsp;проект, как на&nbsp;целое, не&nbsp;занимаясь реконструкцией отдельных классов, залов, спален, номеров, потому что не&nbsp;управляем тем, частью какого целого они будут являться. Потому что продать стулья, значит просто продать «какие-нибудь» стулья, а&nbsp;дальше – повезет/не&nbsp;повезет.</p><p>Мы много раз наблюдали, как там, на&nbsp;финишной прямой, перед&nbsp;сдачей объекта и&nbsp;подготовке его к&nbsp;вводу в&nbsp;эксплуатацию, совсем не&nbsp;весело. И, либо у&nbsp;тебя есть рука помощи, либо ты разбираешься, почему у&nbsp;тебя именно эти стулья. Причем, и&nbsp;за&nbsp;себя разбираешься и&nbsp;за&nbsp;«тех 115 подрядчиков», что поставляли разный товар и&nbsp;оказывали всевозможные услуги в&nbsp;разные сроки длинного пути к&nbsp;финишу.</p><p>Тут очень хорошо подходит старая русская пословица «Один в&nbsp;поле не&nbsp;воин».</p></div></article>
+          <article><button type="button">Какой у&nbsp;вас срок поставки?<i>+</i></button><div class="accordion__answer"><p>Мы давно отказались от&nbsp;такой терминологии в&nbsp;своей работе, потому что когда мы говорим о&nbsp;поставках мебели, оборудования и&nbsp;сопутствующих товаров на&nbsp;объект, то&nbsp;это большой этап работы над&nbsp;проектом, и&nbsp;он напрямую зависит от&nbsp;многих факторов, на&nbsp;которые влияем не&nbsp;мы. Например, к&nbsp;какому сроку должен быть сдан объект, какая его строительная динамика, как она коррелирует с&nbsp;конечным сроком сдачи, какие помещения мы должны оснастить в&nbsp;первую очередь для&nbsp;прохода принимающих комиссий и&nbsp;тд.</p><p>В&nbsp;конце концов, мы бы&nbsp;уточняли, о&nbsp;какой группе товаров в&nbsp;вопросе идет речь? Монтируемой или не&nbsp;монтируемой, мелкоштучной или крупногабаритной?</p><p>Есть сильно усредненные данные, просчитанные нами на&nbsp;разные типы объектов. Например, садик на&nbsp;200 мест можно «сделать» за&nbsp;2 месяца, при&nbsp;крайне благоприятных условиях на&nbsp;стройке и&nbsp;при&nbsp;приемке — объект готов, отделка закончена, никакие иные работы не&nbsp;ведутся, эксплуатация сформирована, т.е. штат нанят, заинтересован, сроки фиксированы, и&nbsp;в&nbsp;них заинтересованы все участники процесса.</p><p>Как видите, все начинается от&nbsp;обратного – к&nbsp;какому сроку готовим объект, каким временем располагаем, что можем предложить именно под&nbsp;эту задачу и&nbsp;бюджет и&nbsp;так далее…</p></div></article>
+          <article><button type="button">Сможете дать нам самую низкую цену?<i>+</i></button><div class="accordion__answer"><p>Нет. И&nbsp;даже пытаться не&nbsp;будем. Потому что, если вас интересует аспект максимально низкой цены, как базовый критерий – вы не&nbsp;наш клиент, а&nbsp;мы не&nbsp;ваш поставщик.</p><p>«Размышляла я тут однажды, что за&nbsp;зверь такой – идеальный клиент? А&nbsp;всё, как в&nbsp;джунглях. Первое и&nbsp;главное – «мы с&nbsp;тобой одной крови». То&nbsp;есть, ценности у&nbsp;нас схожие. Не&nbsp;денег сэкономить и&nbsp;сделать кое-как, а&nbsp;сделать максимально хорошо в&nbsp;тех ресурсах, которыми мы располагаем. И, помня, для&nbsp;кого мы это делаем. Дети и&nbsp;бюджет – эти два слова важные в&nbsp;равной степени при&nbsp;реализации проектов. Второе – партнерство. Мы не&nbsp;одинаковые, но&nbsp;мы равные. Не&nbsp;один обслуживает другого, а&nbsp;два равных партнера вносят каждый свой вклад в&nbsp;одно общее дело. Третье – адекватность. «Бесплатно, быстро и&nbsp;в&nbsp;итальянском качестве» бывает только в&nbsp;сказках. В&nbsp;реальности, при&nbsp;таких вводных на&nbsp;выходе – бывает же&nbsp;такое фантастическое непотребство. А&nbsp;это не&nbsp;то, ради чего мы приходим на&nbsp;работу и&nbsp;закатываем рукава. Такой портрет тремя мазками получается». Фомина Елена</p></div></article>
+          <article><button type="button">Берётесь за&nbsp;объекты без&nbsp;готового ТХ?<i>+</i></button><div class="accordion__answer"><p>Да. Можно прийти с&nbsp;ведомостью помещений, проектом, перечнем позиций или обычным описанием задачи.</p></div></article>
+          <article><button type="button">Возможна ли&nbsp;поставка мебели по&nbsp;индивидуальным проектам?<i>+</i></button><div class="accordion__answer"><p>Да, собственное производство позволяет адаптировать размеры, материалы и&nbsp;конструкцию под&nbsp;конкретное помещение.</p></div></article>
+          <article><button type="button">Как рассчитать стоимость оснащения?<i>+</i></button><div class="accordion__answer"><p>Пришлите исходные данные — мы уточним состав поставки и&nbsp;подготовим предварительный расчёт.</p></div></article>
+          <article><button type="button">Работаете с&nbsp;регионами с&nbsp;ограниченной транспортной доступностью?<i>+</i></button><div class="accordion__answer"><p>Да, логистику, разгрузку, сборку и&nbsp;монтаж планируем с&nbsp;учётом особенностей объекта и&nbsp;региона.</p></div></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lead-modal" id="lead-modal" hidden>
+    <div class="lead-modal__backdrop" data-lead-close tabindex="-1"></div>
+    <div class="lead-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="lead-modal-title">
+      <button type="button" class="lead-modal__close" data-lead-close aria-label="Закрыть">&times;</button>
+      <div class="lead-modal__layout">
+        <div class="lead-modal__media" aria-hidden="true">
+          <div class="lead-modal__copy">
+            <h2 id="lead-modal-title">Получите предварительный расчёт</h2>
+            <p>Пришлите ТХ, ведомость или опишите объект — посмотрим задачу и&nbsp;вернём ориентир по&nbsp;составу и&nbsp;срокам.</p>
+            <p>Менеджер свяжется в&nbsp;течение 2 рабочих дней и&nbsp;уточнит детали.</p>
+          </div>
+        </div>
+        <form class="hero__form glass-card" id="lead-modal-form" action="#" method="post">
+          <h2 class="hero__form-title">Оставьте контакты</h2>
+          <label class="hero__form-field">
+            <span>Имя</span>
+            <input type="text" name="name" placeholder="Имя" autocomplete="name" required>
+          </label>
+          <label class="hero__form-field">
+            <span>Телефон</span>
+            <input type="tel" name="phone" placeholder="Телефон" autocomplete="tel" required>
+          </label>
+          <label class="hero__form-file">
+            <input type="file" name="attachment" accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png,.zip" data-hero-file>
+            <span class="hero__form-file-icon" aria-hidden="true"></span>
+            <span class="hero__form-file-label" data-hero-file-label>Прикрепить ТХ или ведомость</span>
+          </label>
+          <button class="button button--orange" type="submit" data-roll-fill-button>
+            <span data-roll-fill-label>Отправить на&nbsp;расчёт</span>
+            <i class="arrow" data-roll-fill-icon aria-hidden="true"></i>
+          </button>
+          <p class="hero__form-note">Ответим в&nbsp;течение 2 рабочих дней</p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="shell site-footer__top">
+      <div class="site-footer__brand">
+        <a class="brand" href="#top"><img class="brand__logo" src="assets/images/rialtorg-logo.png" alt="" decoding="async"><span class="brand__text">РиалТорг</span></a>
+        <p>Комплексное оснащение образовательных и&nbsp;социальных объектов — от&nbsp;проверки ТХ до&nbsp;монтажа и&nbsp;документов.</p>
+      </div>
+      <nav class="site-footer__nav" aria-label="Навигация в подвале">
+        <div class="site-footer__col">
+          <h3>Решения</h3>
+          <a href="#solutions">Оснащение объектов</a>
+          <a href="#turnkey">Комплектация под&nbsp;ключ</a>
+          <a href="#rooms">Готовые помещения</a>
+          <a href="#catalog">Каталог товаров</a>
+        </div>
+        <div class="site-footer__col">
+          <h3>Компания</h3>
+          <a href="#process">Этапы работы</a>
+          <a href="#about">О&nbsp;компании</a>
+          <a href="#projects">Объекты</a>
+          <a href="#news">Новости</a>
+        </div>
+        <div class="site-footer__col">
+          <h3>Клиентам</h3>
+          <a href="#documents">Документы</a>
+          <a href="#faq">Частые вопросы</a>
+          <a href="#testimonials">Отзывы</a>
+          <a href="#calculator">Калькулятор стоимости</a>
+          <a href="#request">Оставить заявку</a>
+        </div>
+      </nav>
+      <div class="site-footer__contacts">
+        <strong>8 800 350-09-24</strong>
+        <a href="mailto:office@rialtorg.ru">office@rialtorg.ru</a>
+        <span>Анна Метальникова — руководитель отдела продаж<br>Минимальная сумма заказа: от&nbsp;200 000 ₽</span>
+        <a class="button button--orange" href="#lead-modal" data-lead-open data-roll-fill-button>
+          <span data-roll-fill-label>Заказать звонок</span>
+          <i class="arrow" data-roll-fill-icon aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+    <div class="shell site-footer__bottom">
+      <span>© 2026 РиалТорг</span>
+      <a href="#top">Наверх</a>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/ScrollSmoother.min.js"></script>
+  <script src="assets/vendor/lucide.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
