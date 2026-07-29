@@ -52,7 +52,7 @@
 
   /* Sections */
   .section {
-    padding: 48px 0;
+    padding: 0;
     scroll-margin-top: 72px;
   }
 
@@ -440,10 +440,31 @@
 
   main > section {
     margin-top: 120px;
+    padding-top: 0;
+    padding-bottom: 0;
   }
 
   main > section.stage {
     margin-top: 0;
+    padding-top: 120px;
+  }
+
+  main > section.production,
+  main > section.news,
+  main > section.request {
+    margin-top: 80px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  main > section.production + section,
+  main > section.news + section,
+  main > section.request + section {
+    margin-top: 80px;
+  }
+
+  main > section.faq {
+    padding-bottom: 120px;
   }
 
   .image-cta__inner {

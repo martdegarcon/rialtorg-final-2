@@ -8,6 +8,95 @@ main > section {
   content-visibility: visible !important;
   contain: none !important;
   overflow: visible !important;
+  margin-top: 120px !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+main > section.stage {
+  margin-top: 0 !important;
+  padding-top: 120px !important;
+}
+
+/* Gray bands: 40px soft padding + 80px white gap = 120 to content */
+main > section.production,
+main > section.news,
+main > section.request {
+  margin-top: 80px !important;
+  padding-top: 40px !important;
+  padding-bottom: 40px !important;
+}
+
+main > section.production + section,
+main > section.news + section,
+main > section.request + section {
+  margin-top: 80px !important;
+}
+
+main > section.faq {
+  padding-bottom: 120px !important;
+}
+
+/* Section head CTAs stay in the grid — no absolute drift */
+.process__head {
+  position: relative;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  align-items: start !important;
+  gap: 24px !important;
+}
+
+.process__head .button,
+.section-head--three > .button,
+.documents__button {
+  position: static !important;
+  top: auto !important;
+  right: auto !important;
+  left: auto !important;
+  margin-top: 0 !important;
+  margin-left: 0 !important;
+  justify-self: end !important;
+  align-self: start !important;
+}
+
+.process .section-intro {
+  pointer-events: auto !important;
+  width: auto !important;
+  max-width: none !important;
+}
+
+.process .section-intro h2 {
+  width: auto !important;
+  max-width: 100% !important;
+}
+
+.news .section-head--three {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  align-items: start !important;
+  gap: 16px !important;
+  width: 100%;
+}
+
+.news .section-intro {
+  width: auto !important;
+  max-width: none !important;
+  min-width: 0;
+}
+
+.news .section-intro h2,
+.news .section-intro > p {
+  width: auto !important;
+  max-width: 100% !important;
+}
+
+.news .section-head--three > .button {
+  position: relative !important;
+  justify-self: end !important;
+  align-self: start !important;
+  flex-shrink: 0;
+  white-space: nowrap;
+  z-index: 2;
 }
 
 .nav { z-index: 100; }
@@ -79,8 +168,7 @@ main > section {
 }
 
 @media (min-width: 1501px) {
-  .documents:not(.production):not(.news):not(.request):not(.faq),
-  main > section.section:not(.production):not(.news):not(.request):not(.faq) {
+  .documents {
     padding-bottom: 0 !important;
   }
 }
