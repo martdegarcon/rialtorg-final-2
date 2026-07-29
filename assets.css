@@ -1,9 +1,9 @@
 .hero__media{background-image:url("assets/images/Rectangle%201.png")}
 
-.stage__grid .feature-tile:nth-child(1){background-image:url("assets/images/connect-1.png?v=2")}
-.stage__grid .feature-tile:nth-child(2){background-image:url("assets/images/connect-2.png?v=3")}
-.stage__grid .feature-tile:nth-child(3){background-image:url("assets/images/connect-3.png?v=3")}
-.stage__grid .feature-tile:nth-child(4){background-image:url("assets/images/connect-4.png?v=2")}
+.stage__grid .feature-tile:nth-child(1){background-image:url("assets/images/connect-1.png?v=4")}
+.stage__grid .feature-tile:nth-child(2){background-image:url("assets/images/connect-2.png?v=4")}
+.stage__grid .feature-tile:nth-child(3){background-image:url("assets/images/connect-3.png?v=4")}
+.stage__grid .feature-tile:nth-child(4){background-image:url("assets/images/connect-4.png?v=4")}
 
 .process-card:nth-child(1) .asset{background-image:url("assets/images/a50fa19e8b4595bdfb429c7133fb77d3aa72071d.png")}
 .process-card:nth-child(2) .asset{background-image:url("assets/images/d2e8d0e3368cb9068067af9b9c1e07878e90b279.png")}
