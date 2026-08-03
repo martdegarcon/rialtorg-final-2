@@ -442,9 +442,35 @@ main > section.faq {
   .product-card,
   .project-card,
   .news-card,
+  .wellness-card,
   .documents__grid article,
   .testimonials__grid article {
     min-height: auto !important;
     height: auto !important;
+  }
+
+  .stage__grid,
+  .rooms__grid,
+  .catalog__grid,
+  .projects__track,
+  .wellness__track,
+  .documents__grid,
+  .news__grid,
+  .testimonials__grid,
+  .process__track {
+    padding-bottom: 0 !important;
+  }
+
+  .process__head {
+    display: flex !important;
+    grid-template-columns: none !important;
+  }
+
+  .process__head > .button,
+  .section-head--three > .button,
+  .documents__button,
+  .news .section-head--three > .button {
+    justify-self: stretch !important;
+    width: 100%;
   }
 }
