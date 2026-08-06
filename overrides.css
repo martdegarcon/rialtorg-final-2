@@ -7,7 +7,8 @@
 main > section {
   content-visibility: visible !important;
   contain: none !important;
-  overflow: visible !important;
+  overflow-x: clip !important;
+  overflow-y: visible !important;
   margin-top: 120px !important;
   padding-top: 0 !important;
   padding-bottom: 0 !important;
@@ -37,15 +38,7 @@ main > section.faq {
   padding-bottom: 120px !important;
 }
 
-/* Section head CTAs stay in the grid — no absolute drift */
-.process__head {
-  position: relative;
-  display: grid !important;
-  grid-template-columns: minmax(0, 1fr) auto !important;
-  align-items: start !important;
-  gap: 24px !important;
-}
-
+/* Section head CTAs: desktop side-by-side only. Mobile/tablet stack in mobile.css / tablet.css */
 .process__head .button,
 .section-head--three > .button,
 .documents__button {
@@ -53,10 +46,7 @@ main > section.faq {
   top: auto !important;
   right: auto !important;
   left: auto !important;
-  margin-top: 0 !important;
   margin-left: 0 !important;
-  justify-self: end !important;
-  align-self: start !important;
 }
 
 .process .section-intro {
@@ -68,14 +58,6 @@ main > section.faq {
 .process .section-intro h2 {
   width: auto !important;
   max-width: 100% !important;
-}
-
-.news .section-head--three {
-  display: grid !important;
-  grid-template-columns: minmax(0, 1fr) auto !important;
-  align-items: start !important;
-  gap: 16px !important;
-  width: 100%;
 }
 
 .news .section-intro {
@@ -90,13 +72,39 @@ main > section.faq {
   max-width: 100% !important;
 }
 
-.news .section-head--three > .button {
-  position: relative !important;
-  justify-self: end !important;
-  align-self: start !important;
-  flex-shrink: 0;
-  white-space: nowrap;
-  z-index: 2;
+@media (min-width: 1024px) {
+  .process__head {
+    position: relative;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto !important;
+    align-items: start !important;
+    gap: 24px !important;
+  }
+
+  .process__head .button,
+  .section-head--three > .button,
+  .documents__button {
+    margin-top: 0 !important;
+    justify-self: end !important;
+    align-self: start !important;
+  }
+
+  .news .section-head--three {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto !important;
+    align-items: start !important;
+    gap: 16px !important;
+    width: 100%;
+  }
+
+  .news .section-head--three > .button {
+    position: relative !important;
+    justify-self: end !important;
+    align-self: start !important;
+    flex-shrink: 0;
+    white-space: nowrap;
+    z-index: 2;
+  }
 }
 
 .nav { z-index: 100; }
@@ -319,8 +327,8 @@ main > section.faq {
   margin-top: 40px !important;
 }
 
-/* Full-bleed team blocks: 120px from bottom, copy + quote aligned on button baseline. */
-@media (min-width: 768px) {
+/* Full-bleed team blocks: desktop artboard only (not tablets). */
+@media (min-width: 1024px) {
   .image-cta.team {
     height: 1080px;
     min-height: 1080px;
@@ -379,6 +387,31 @@ main > section.faq {
     margin: 0;
     flex: 0 0 487px;
     display: block;
+  }
+}
+
+/* Mid desktop: keep team copy readable when sidebar quote is present. */
+@media (min-width: 1024px) and (max-width: 1499px) {
+  .image-cta.team .team__copy {
+    width: min(640px, calc(100% - 420px));
+    max-width: calc(100% - 420px);
+  }
+
+  .image-cta.team .team__quote,
+  .image-cta.team .team__help {
+    width: 380px;
+    max-width: min(380px, 36%);
+    flex: 0 0 auto;
+  }
+
+  .image-cta.team .team__footer {
+    gap: 32px;
+    bottom: 80px;
+  }
+
+  .image-cta.team {
+    height: auto;
+    min-height: 900px;
   }
 }
 

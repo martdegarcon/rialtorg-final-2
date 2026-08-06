@@ -22,7 +22,7 @@
     }
   });
 
-  const isMobileNav = () => window.matchMedia('(max-width: 1200px)').matches;
+  const isMobileNav = () => window.matchMedia('(max-width: 1023px)').matches;
 
   document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape') closeMenu();
@@ -863,7 +863,7 @@
     const navItems = nav?.querySelector('.nav__items');
     if (!nav || !navItems) return () => {};
 
-    const desktopQuery = window.matchMedia('(min-width: 1201px)');
+    const desktopQuery = window.matchMedia('(min-width: 1024px)');
     let lastScrollY = window.scrollY;
     let scrollTick = 0;
     let scrollAccumulator = 0;
